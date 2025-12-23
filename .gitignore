@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Env
+.env
+
+# Build
+dist/
+.next/
+
+# Logs
+logs/
+
+# Uploads
+uploads/
+processed/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
